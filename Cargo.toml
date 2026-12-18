@@ -1,0 +1,11 @@
+[workspace]
+resolver = "3"
+members = [
+    "backend",
+    "crates/mobile-core",
+    "crates/mobile-bindings",
+]
+
+[workspace.package]
+edition = "2024"
+version = "0.1.0"
